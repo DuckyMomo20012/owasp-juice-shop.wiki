@@ -1,6 +1,6 @@
 # CSRF
 
-**Difficulty**: :star2:
+**Difficulty**: :star2::star2::star2:
 
 **Description**: Change the name of a user by performing Cross-Site Request Forgery from [another origin](http://htmledit.squarefree.com/).
 
